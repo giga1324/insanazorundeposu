@@ -1,0 +1,2 @@
+# insanazorundeposu
+hiçbişi bilmiyorum
